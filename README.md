@@ -14,9 +14,9 @@ Open the [nihongo-friends folder](./nihongo-friends/) for the complete source, s
 
 ## Japanese Reading Bookshelf
 
-[Open the private bookshelf](https://andy-kutsushita-ehon.awakeazure4.chatgpt.site) · [Story list and reader code](./japanese-reading-bookshelf/)
+[Open the public bookshelf](https://andy-kutsushita-ehon.awakeazure4.chatgpt.site) · [Story list and reader code](./japanese-reading-bookshelf/)
 
-Ten illustrated Japanese stories for beginners, with 60 narrated pages and speaking prompts for one-to-one lessons. Teacher sign-in required.
+Ten illustrated Japanese stories for beginners, with 60 narrated pages and speaking prompts for one-to-one lessons.
 
 [Lessons with Andy](https://www.andychumenglishjapanese.com/) · [Instagram @andyteachesenglish](https://www.instagram.com/andyteachesenglish/)
 
