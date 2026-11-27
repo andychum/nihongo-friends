@@ -12,6 +12,12 @@ Open the [nihongo-friends folder](./nihongo-friends/) for the complete source, s
 
 [Play the current private preview](https://nihongo-friends-lesson-one-andy.awakeazure4.chatgpt.site) (ChatGPT sign-in required).
 
+## Japanese Reading Bookshelf
+
+[Open the private bookshelf](https://andy-kutsushita-ehon.awakeazure4.chatgpt.site) · [Story list and reader code](./japanese-reading-bookshelf/)
+
+Ten illustrated Japanese stories for beginners, with 60 narrated pages and speaking prompts for one-to-one lessons. Teacher sign-in required.
+
 [Lessons with Andy](https://www.andychumenglishjapanese.com/) · [Instagram @andyteachesenglish](https://www.instagram.com/andyteachesenglish/)
 
 Original activities following the grammar sequence of GENKI I, third edition. Independent resource; no textbook pages, recordings or illustrations are included.
