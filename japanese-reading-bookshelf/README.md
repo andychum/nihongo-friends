@@ -2,7 +2,7 @@
 
 Ten illustrated beginner Japanese stories by Andy Chum for children learning in one-to-one online lessons.
 
-**[Open the private reading bookshelf](https://andy-kutsushita-ehon.awakeazure4.chatgpt.site)** · Teacher access requires the authorised ChatGPT account. In a live lesson, the teacher can share the browser window and computer sound.
+**[Open the public reading bookshelf](https://andy-kutsushita-ehon.awakeazure4.chatgpt.site)** · Anyone with the link can read and listen. In a live lesson, the teacher can share the browser window and computer sound.
 
 ## Inside the bookshelf
 
@@ -23,7 +23,7 @@ Each story has six pages, with a short kana reading, an illustration, Japanese n
 
 ## Reader code
 
-[View the HTML reader](./reader.html). The reader includes page navigation, audio playback, slower listening, text hiding and question reveal. The complete illustrated and narrated lessons are on the private bookshelf linked above.
+[View the HTML reader](./reader.html). The reader includes page navigation, audio playback, slower listening, text hiding and question reveal. The complete illustrated and narrated lessons are on the public bookshelf linked above.
 
 To use the reader with your own material, place `story.js` alongside `reader.html`. Each entry contains the reading, an image description, and a speaking prompt.
 
